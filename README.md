@@ -19,11 +19,11 @@ File exports and other printers' profiles don't open the window. If the window c
 
 ## Install
 
-1. Copy `opencreator_send_any.py` to `orca_plugins/opencreator_send/` in Orca's data folder (Help > Show Configuration Folder), then restart Orca and enable it under File > Plugins.
-   The `_any` ending is the target OS suffix Orca Cloud asks for: the plugin is plain Python and runs on every OS.
-2. In your Creator 5 print preset, add **OpenCreator Send** to the slicing pipeline plugin setting (`slicing_pipeline_plugin`), under Others.
-3. Set the printer's connection to your Moonraker address. Orca asks for network and thread permission on first use.
-4. Turn off **Use 3MF instead of G-code** under Printer settings > Basic information, and keep **Use printer agents instead of print hosts** off in Preferences. The window only opens on Orca's plain G-code upload; with Use 3MF on, the plugin says so and the print is sent unchanged.
+1. Copy `opencreator_send_any.py` to `orca_plugins/opencreator_send/` in Orcaslicer's data folder (Help > Show Configuration Folder), then restart Orcasclier and enable it under File > Plugins. The `_any` ending is the target OS suffix Orca Cloud asks for: the plugin is plain Python and runs on every OS.
+2. In Orcasclier, open the Printer connection section. Change host to Moonraker and enter the Moonraker address. Orca asks for network and thread permission on first use.
+3. In the printer's Basic Information, under Advanced, disable/uncheck **Use 3MF instead of G-code** so it is disabled. The window only opens on Orca's plain G-code upload; with Use 3MF on, the plugin says so and the print is sent unchanged.
+4. Next in Orcaslicer, in the process section, choose Others. Scroll down to "Slicing Pipeline Plugin. Click Add plugin. Choose **OpenCreator Send** (`slicing_pipeline_plugin`).
+5. Finally, in the file menu, in Preferences, under the Developer tab, enable/check **Use printer agents instead of print hosts** so it is enabled. 
 
 To see what it did on a send, read `opencreator_send.log` next to the plugin.
 
